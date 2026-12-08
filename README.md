@@ -30,7 +30,7 @@
 ```typescript
 const ritesh = {
   title: "Full Stack Developer | CSE Student",
-  stack: ["C", "Python", "Java", "HTML", "CSS", "JavaScript", "React", "Node.js", "Express"],
+  stack: ["C", "C++", "Java", "HTML", "CSS", "JavaScript", "React", "Node.js", "Express"],
   launchedProjects: ["Booking-Appointment-Website"],
   currentlyLearning: ["System Design", "Advanced React Patterns"],
   status: "Actively building & learning 🌱",
