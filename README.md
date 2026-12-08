@@ -19,7 +19,7 @@
 ## 🧑‍💻 About Me
 
 - 🎓 Computer Science student, currently deep in the world of **Full Stack Development**
-- 🛠️ Comfortable across the stack — from **C / Python / Java** fundamentals to **React & Node.js** builds
+- 🛠️ Comfortable across the stack — from **C / Java** fundamentals to **React & Node.js** builds
 - 🚀 Shipped my first real-world project: an end-to-end **appointment booking platform**
 - 📚 Always learning — currently leveling up my backend & system design skills
 - 💼 **Open to:** Full Stack Developer roles, internships & collaborations
