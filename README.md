@@ -36,14 +36,6 @@
 
 </div>
 
-## Contribution calendar
-
-![Public contributions last year](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fgithub-contributions-api.jogruber.de%2Fv4%2Fritesh691%3Fy%3Dlast&query=%24.total.lastYear&label=contributions%20last%20year&color=2ea043)
-
-*Third-party count may differ from GitHub.*
-
-![Contributions](https://github-contribution-merger.apoorvdarshan.com/api/merge?users=ritesh691&colors=39d353)
-
 ## Contribution activity (last 30 days)
 
 <p align="center"><img src="https://github.pumbas.net/api/contributions/ritesh691" alt="ritesh691's GitHub contributions over the last 30 days" width="70%" /></p>
