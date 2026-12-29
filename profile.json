@@ -1,0 +1,23 @@
+{
+  "username": "ritesh691",
+  "name": "Ritesh Prasad",
+  "accent": "#d7ff3c",
+  "roles": ["Full Stack Developer", "CSE Student"],
+  "chips": ["@ritesh691", "Open to work"],
+  "headlines": ["Building full-stack applications.", "Learning backend and system design.", "Open to internships and collaborations."],
+  "about": "Computer Science student exploring full-stack development, from C and Java fundamentals to React and Node.js builds. I enjoy turning ideas into working code.",
+  "now": "Learning system design and advanced React patterns.",
+  "links": [
+    {"kind": "github", "label": "GitHub", "handle": "ritesh691", "url": "https://github.com/ritesh691"},
+    {"kind": "linkedin", "label": "LinkedIn", "handle": "ritesh-prasad", "url": "https://www.linkedin.com/in/ritesh-prasad-9a6a17342/"},
+    {"kind": "website", "label": "Portfolio", "handle": "ritesh-prasad.me", "url": "https://www.ritesh-prasad.me/"},
+    {"kind": "website", "label": "Resume", "handle": "View resume", "url": "https://www.ritesh-prasad.me/assets/Ritesh-Prasad-Resume.pdf"}
+  ],
+  "work_subtitle": "Featured projects",
+  "projects": [
+    {"repo": "SkillBridge", "description": "A student platform for internships, skill matching and learning resources.", "language": "JavaScript", "language_color": "#f1e05a"},
+    {"repo": "Twitter-clone", "description": "A full-stack Twitter/X clone built with HTML, CSS, JavaScript, Node.js and Express.js.", "language": "JavaScript", "language_color": "#f1e05a"},
+    {"repo": "Booking-Appointment-Website", "description": "A full-stack appointment booking and scheduling application.", "language": "JavaScript", "language_color": "#f1e05a"}
+  ],
+  "tools": ["c", "cpp", "java", "py", "html", "css", "js", "react", "nodejs", "express", "mongodb"]
+}
